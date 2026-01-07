@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <link rel="stylesheet" href="style.css">
+    <div class="container">
+        <header>
+            <h1><i class="fas fa-dragon"></i> Формування команди персонажів</h1>
+            <p class="subtitle">Створіть свою ідеальну команду з 3 героїв, які володіють Magic або Leadership</p>
+        </header>
+
+        <div class="main-content">
+            <div class="left-panel">
+                <h2><i class="fas fa-users"></i> Всі персонажі</h2>
+                <div class="characters-grid" id="characters-grid">
+                </div>
+            </div>
+
+            <div class="right-panel">
+                <div class="team-section">
+                    <h2><i class="fas fa-shield-alt"></i> Команда <span class="team-count">(0/3)</span></h2>
+                    <p class="team-requirements">Максимум 3 персонажі з навичками Magic або Leadership</p>
+                    
+                    <div class="team-area" id="team-area">
+                        <div class="empty-team-message">
+                            <i class="fas fa-hand-point-left"></i>
+                            <p>Перетягніть персонажів сюди або натисніть кнопку "Додати в команду"</p>
+                        </div>
+                    </div>
+                    
+                    <div class="team-controls">
+                        <button type="button" id="save-team-btn" class="btn">
+                            <i class="fas fa-save"></i> Зберегти команду
+                        </button>
+                        <button type="button" id="clear-team-btn" class="btn btn-clear">
+                            <i class="fas fa-trash"></i> Очистити команду
+                        </button>
+                    </div>
+                    
+                    <div class="team-stats" id="team-stats">
+                        <h3>Статистика команди:</h3>
+                        <div class="stats-grid">
+                            <div class="stat-item">
+                                <span class="stat-label">Загальний рівень:</span>
+                                <span class="stat-value" id="total-level">0</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-label">Середня сила:</span>
+                                <span class="stat-value" id="avg-strength">0</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-label">Середня спритність:</span>
+                                <span class="stat-value" id="avg-agility">0</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-label">Середній інтелект:</span>
+                                <span class="stat-value" id="avg-intelligence">0</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="image-modal" id="image-modal">
+            <div class="modal-content">
+                <span class="close-modal" id="close-modal">&times;</span>
+                <div class="modal-image-container">
+                    <img id="modal-image" src="" alt="Увеличенное изображение персонажа">
+                </div>
+                <div class="modal-character-info">
+                    <h3 id="modal-character-name"></h3>
+                    <p id="modal-character-class"></p>
+                    <div class="modal-character-stats" id="modal-character-stats"></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="notification" id="notification"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

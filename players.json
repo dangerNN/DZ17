@@ -1,0 +1,65 @@
+[
+  {
+    "id": 1,
+    "name": "Aragorn",
+    "level": 12,
+    "class": "Warrior",
+    "skills": ["Leadership", "Swordsmanship", "Tracking"],
+    "stats": { "strength": 85, "agility": 60, "intelligence": 70 },
+    "image": "images/aragorn.png"
+  },
+  {
+    "id": 2,
+    "name": "Legolas",
+    "level": 10,
+    "class": "Archer",
+    "skills": ["Archery", "Agility", "Sight"],
+    "stats": { "strength": 60, "agility": 95, "intelligence": 75 },
+    "image": "images/legolas.png"
+  },
+  {
+    "id": 3,
+    "name": "Gandalf",
+    "level": 15,
+    "class": "Mage",
+    "skills": ["Magic", "Wisdom", "Fireworks"],
+    "stats": { "strength": 50, "agility": 55, "intelligence": 100 },
+    "image": "images/gandalf.png"
+  },
+  {
+    "id": 4,
+    "name": "Gimli",
+    "level": 9,
+    "class": "Warrior",
+    "skills": ["Axe Fighting", "Stamina", "Mining"],
+    "stats": { "strength": 80, "agility": 45, "intelligence": 60 },
+    "image": "images/gimli.png"
+  },
+  {
+    "id": 5,
+    "name": "Eowyn",
+    "level": 11,
+    "class": "Knight",
+    "skills": ["Swordsmanship", "Courage", "Leadership"],
+    "stats": { "strength": 75, "agility": 65, "intelligence": 80 },
+    "image": "images/eowyn.png"
+  },
+  {
+    "id": 6,
+    "name": "Frodo",
+    "level": 7,
+    "class": "Rogue",
+    "skills": ["Stealth", "Luck", "Courage"],
+    "stats": { "strength": 40, "agility": 80, "intelligence": 65 },
+    "image": "images/frodo.png"
+  },
+  {
+    "id": 7,
+    "name": "Saruman",
+    "level": 14,
+    "class": "Mage",
+    "skills": ["Magic", "Deception", "Darkness"],
+    "stats": { "strength": 45, "agility": 50, "intelligence": 95 },
+    "image": "images/saruman.png"
+  }
+]
